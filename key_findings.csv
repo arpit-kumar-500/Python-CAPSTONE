@@ -1,0 +1,4 @@
+,Finding Number,Key Findings
+0,1,Explained by: Log GDP per capita has the strongest positive correlation with happiness (0.6814).
+1,2,GDP Contribution has the highest individual R-squared score (0.4643).
+2,3,The multiple linear regression model achieved an R-squared score of 0.5840 on the test dataset.

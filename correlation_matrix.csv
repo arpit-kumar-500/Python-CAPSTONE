@@ -1,0 +1,5 @@
+,Life evaluation (3-year average),Explained by: Log GDP per capita,Explained by: Healthy life expectancy,Explained by: Freedom to make life choices
+Life evaluation (3-year average),1.0,0.6813639516676109,0.6597896975552666,0.4915765370734893
+Explained by: Log GDP per capita,0.6813639516676109,1.0,0.5410529769244123,0.49009826603067536
+Explained by: Healthy life expectancy,0.6597896975552666,0.5410529769244123,1.0,0.28830314460236994
+Explained by: Freedom to make life choices,0.4915765370734893,0.49009826603067536,0.28830314460236994,1.0
